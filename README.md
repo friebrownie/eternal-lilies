@@ -62,7 +62,7 @@ la animación en un regalo digital lleno de significado.
 Puedes visualizar el proyecto desde cualquier computadora,
 tablet o dispositivo móvil, sin instalar aplicaciones.
 
-### [Abrir Eternal Lilies 🌸](https://fricson-encarnacion.github.io/eternal-lilies/)
+### [Abrir Eternal Lilies 🌸](https://friebrownie.github.io/eternal-lilies/)
 
 ## 💌 Dedicatoria
 
@@ -77,11 +77,12 @@ empresaria de la casa y mejor mamá del mundo <3
 
 ## 👨‍💻 Desarrollador
 
-**Fricson Yahir Encarnación Gómez**
+**Liberato (@friebrownie)**
 
 - Estudiante de Ingeniería en Sistemas de Información.
 - Apasionado por la programación y la tecnología.
-- GitHub: [fricson-encarnacion](https://github.com/fricson-encarnacion)
+- Ecuador.
+- GitHub: [@friebrownie](https://github.com/friebrownie)
 
 ## 📅 Fecha del proyecto
 
