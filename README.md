@@ -94,7 +94,7 @@ empresaria de la casa y mejor mamá del mundo <3
 - Activar el sonido para disfrutar de la experiencia completa, si está disponible.
 - Visualizar la animación en pantalla completa.
 - Esperar a que finalice la animación para leer la dedicatoria.
-- 
+  
 ---
 
 <div align="center">
