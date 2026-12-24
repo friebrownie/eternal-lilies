@@ -64,6 +64,18 @@ tablet o dispositivo móvil, sin instalar aplicaciones.
 
 ### [Abrir Eternal Lilies 🌸](https://friebrownie.github.io/eternal-lilies/)
 
+## 📂 Estructura del proyecto
+
+```text
+eternal-lilies/
+├── index.html    # Interfaz y experiencia web
+├── lirios.mp4    # Animación artística de los lirios
+└── README.md     # Documentación del proyecto
+```
+
+El proyecto cuenta con una estructura sencilla que facilita
+su mantenimiento y publicación mediante GitHub Pages.
+
 ## 💌 Dedicatoria
 
 Estas flores no se marchitan porque están hechas con código,
