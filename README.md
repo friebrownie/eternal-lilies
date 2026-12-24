@@ -88,6 +88,13 @@ empresaria de la casa y mejor mamá del mundo <3
 
 24 de diciembre de 2026 — Navidad.
 
+## 💡 Recomendaciones de visualización
+
+- Utilizar un navegador web actualizado.
+- Activar el sonido para disfrutar de la experiencia completa, si está disponible.
+- Visualizar la animación en pantalla completa.
+- Esperar a que finalice la animación para leer la dedicatoria.
+- 
 ---
 
 <div align="center">
